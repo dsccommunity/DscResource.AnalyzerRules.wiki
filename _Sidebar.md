@@ -1,4 +1,6 @@
-﻿### Commands
+﻿[Home](Home)
+
+### Commands
 
 - [Measure-CatchClause](Measure-CatchClause)
 - [Measure-DoUntilStatement](Measure-DoUntilStatement)
@@ -16,3 +18,7 @@
 - [Measure-TryStatement](Measure-TryStatement)
 - [Measure-TypeDefinition](Measure-TypeDefinition)
 - [Measure-WhileStatement](Measure-WhileStatement)
+
+### Usage
+
+- [Visual_Studio_Code](Visual_Studio_Code)
