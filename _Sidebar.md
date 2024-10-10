@@ -21,4 +21,4 @@
 
 ### Usage
 
-- [Visual_Studio_Code](Visual_Studio_Code)
+- [Visual-Studio-Code](Visual-Studio-Code)

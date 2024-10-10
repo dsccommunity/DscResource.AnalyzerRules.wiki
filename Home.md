@@ -1,6 +1,6 @@
 # Welcome to the DscResource.AnalyzerRules wiki
 
-<sup>*DscResource.AnalyzerRules v0.3.0-preview0002*</sup>
+<sup>*DscResource.AnalyzerRules v0.3.0-preview0003*</sup>
 
 For the task documentation please see the [README.md](https://github.com/dsccommunity/DscResource.AnalyzerRules/blob/main/README.md)
 
