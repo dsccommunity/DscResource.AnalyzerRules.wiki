@@ -1,5 +1,3 @@
-# Visual Studio Code
-
 These analyzer rules can be used in a project being developed in Visual Studio Code.
 It requires that some settings are set for both Visual Studio Code and PSScriptAnalyzer.
 
